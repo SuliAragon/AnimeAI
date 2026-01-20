@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-anime-cream text-gray-900 dark:bg-anime-dark dark:text-gray-100;
+  }
+}

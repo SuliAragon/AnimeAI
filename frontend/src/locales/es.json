@@ -1,0 +1,76 @@
+{
+    "navbar": {
+        "myList": "Mi Lista",
+        "stats": "Estadísticas",
+        "assistant": "Asistente",
+        "collections": "Colecciones",
+        "searchPlaceholder": "Filtrar mi lista...",
+        "searchNewPlaceholder": "Buscar para añadir nuevo anime...",
+        "searchResults": "Resultados de búsqueda",
+        "addToLibrary": "Añadir a la biblioteca",
+        "noResults": "No se encontraron resultados",
+        "searching": "Buscando...",
+        "added": "¡Añadido!",
+        "schedule": "Agenda Inteligente"
+    },
+    "schedule": {
+        "title": "¿Qué debería ver?",
+        "subtitle": "Dinos cuánto tiempo tienes y encontraremos la sesión perfecta.",
+        "iHave": "Tengo",
+        "minutes": "minutos",
+        "findSession": "Buscar Sesión",
+        "watchingPriority": "Priorizando 'Viendo'",
+        "canWatch": "Puedes ver",
+        "episodes": "episodios",
+        "totalTime": "Tiempo total",
+        "noRecommendations": "No se encontraron recomendaciones para este tiempo. ¡Intenta añadir más animes o aumentar el tiempo!"
+    },
+    "status": {
+        "planToWatch": "Por Ver",
+        "watching": "Viendo",
+        "completed": "Completado",
+        "dropped": "Abandonado"
+    },
+    "stats": {
+        "analytics": "Analíticas",
+        "totalSaved": "Total Guardado",
+        "ratingDistribution": "Distribución de Notas",
+        "topGenres": "Géneros Top",
+        "completionRate": "Tasa de Finalización",
+        "vsStarted": "vs Empezados",
+        "noGenres": "Sin datos de géneros aún."
+    },
+    "chat": {
+        "placeholder": "Escribe un mensaje...",
+        "deleteAll": "Borrar todos los animes",
+        "confirmDelete": "¿Estás seguro de que quieres borrar todos los animes? Esta acción no se puede deshacer.",
+        "thinking": "Pensando...",
+        "title": "Asistente de Anime",
+        "error": "Lo siento, ocurrió un error.",
+        "welcomeMessage": "👋 ¡Hola! Soy tu Agente de Anime. Esto es lo que puedo hacer:\n\n*   **Buscar y Guardar**: Encuentra animes y guárdalos.\n*   **Seguimiento**: Actualiza tu estado de visualización.\n*   **Recomendaciones**: Pide sugerencias similares.\n*   **Anime de Temporada**: Descubre qué se emite ahora.\n*   **Colecciones**: ¡Organiza tu lista por temas!"
+    },
+    "collections": {
+        "title": "Colecciones Inteligentes",
+        "subtitle": "Temas organizados por IA basados en tu lista",
+        "generate": "Generar Nuevas Colecciones",
+        "generating": "Generando...",
+        "noCollections": "Aún no hay colecciones",
+        "clickToGenerate": "¡Haz clic en generar para que la IA organice tu lista de anime!",
+        "generateNow": "Generar Ahora",
+        "noAnimesFound": "No se encontraron animes para esta colección (pueden faltar datos sincronizados).",
+        "errorGenerating": "Error al generar colecciones"
+    },
+    "settings": {
+        "title": "Configuración",
+        "subtitle": "Gestiona los datos y preferencias de la aplicación",
+        "exportData": "Exportar Datos",
+        "exportDescription": "Descarga tu lista de anime guardada como archivo CSV.",
+        "downloadCSV": "Descargar CSV",
+        "importData": "Importar Datos",
+        "importDescription": "Restaura tu lista desde un archivo CSV. Las entradas existentes se actualizarán.",
+        "uploadCSV": "Subir CSV",
+        "importing": "Importando...",
+        "importSuccess": "¡Importación exitosa! Se añadieron {{imported}} nuevos y se actualizaron {{updated}}.",
+        "importError": "Error al importar el archivo CSV."
+    }
+}

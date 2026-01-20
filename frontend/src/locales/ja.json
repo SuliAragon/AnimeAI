@@ -1,0 +1,57 @@
+{
+    "navbar": {
+        "myList": "マイリスト",
+        "stats": "統計",
+        "assistant": "アシスタント",
+        "collections": "コレクション",
+        "searchPlaceholder": "アニメを検索..."
+    },
+    "status": {
+        "planToWatch": "これか見る",
+        "watching": "視聴中",
+        "completed": "完了",
+        "dropped": "視聴中止"
+    },
+    "stats": {
+        "analytics": "分析",
+        "totalSaved": "保存総数",
+        "ratingDistribution": "評価分布",
+        "topGenres": "トップジャンル",
+        "completionRate": "完了率",
+        "vsStarted": "対開始",
+        "noGenres": "ジャンルデータなし"
+    },
+    "chat": {
+        "placeholder": "メッセージを入力...",
+        "thinking": "考え中...",
+        "deleteAll": "すべてのアニメを削除",
+        "confirmDelete": "本当にすべてのアニメを削除しますか？この操作は取り消せません。",
+        "title": "アニメアシスタント",
+        "error": "申し訳ありません、エラーが発生しました。",
+        "welcomeMessage": "👋 こんにちは！アニメエージェントです。できることは以下の通りです：\n\n*   **検索と保存**: アニメを見つけてリストに追加。\n*   **進捗追跡**: 視聴状況を更新。\n*   **おすすめ**: 似た作品を提案。\n*   **季節のアニメ**: 現在放送中の作品を発見。\n*   **コレクション**: テーマ別にリストを整理！"
+    },
+    "collections": {
+        "title": "スマートコレクション",
+        "subtitle": "あなたのリストに基づくAI整理テーマ",
+        "generate": "新しいコレクションを生成",
+        "generating": "生成中...",
+        "noCollections": "コレクションはまだありません",
+        "clickToGenerate": "生成をクリックして、AIにリストを整理させましょう！",
+        "generateNow": "今すぐ生成",
+        "noAnimesFound": "このコレクションのアニメが見つかりません。",
+        "errorGenerating": "コレクションの生成に失敗しました"
+    },
+    "settings": {
+        "title": "設定",
+        "subtitle": "アプリケーションのデータと設定を管理します",
+        "exportData": "データのエクスポート",
+        "exportDescription": "保存されたアニメリストをCSVファイルとしてダウンロードします。",
+        "downloadCSV": "CSVをダウンロード",
+        "importData": "データのインポート",
+        "importDescription": "CSVファイルからリストを復元します。",
+        "uploadCSV": "CSVをアップロード",
+        "importing": "インポート中...",
+        "importSuccess": "インポート成功！ {{imported}}件追加、{{updated}}件更新。",
+        "importError": "CSVファイルのインポートに失敗しました。"
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "navbar": {
+        "myList": "My List",
+        "stats": "Stats",
+        "assistant": "Assistant",
+        "collections": "Collections",
+        "searchPlaceholder": "Filter my list...",
+        "searchNewPlaceholder": "Search to add new anime...",
+        "searchResults": "Search Results",
+        "addToLibrary": "Add to Library",
+        "noResults": "No results found",
+        "searching": "Searching...",
+        "added": "Added!",
+        "schedule": "Smart Schedule"
+    },
+    "schedule": {
+        "title": "What should I watch?",
+        "subtitle": "Tell us how much time you have, and we'll find the perfect session.",
+        "iHave": "I have",
+        "minutes": "minutes",
+        "findSession": "Find Session",
+        "watchingPriority": "Prioritizing 'Watching'",
+        "canWatch": "You can watch",
+        "episodes": "episodes",
+        "totalTime": "Total time",
+        "noRecommendations": "No recommendations found for this time slot. Try adding more anime or increasing the time!"
+    },
+    "status": {
+        "planToWatch": "Plan to Watch",
+        "watching": "Watching",
+        "completed": "Completed",
+        "dropped": "Dropped"
+    },
+    "stats": {
+        "analytics": "Analytics",
+        "totalSaved": "Total Saved",
+        "ratingDistribution": "Rating Distribution",
+        "topGenres": "Top Genres",
+        "completionRate": "Completion Rate",
+        "vsStarted": "vs Started",
+        "noGenres": "No genre data available yet."
+    },
+    "chat": {
+        "placeholder": "Type a message...",
+        "thinking": "Thinking...",
+        "title": "Anime Assistant",
+        "error": "Sorry, I encountered an error.",
+        "welcomeMessage": "👋 Hi! I'm your Anime Agent. Here's what I can do for you:\n\n*   **Search & Save**: Find anime and add them to your list.\n*   **Track Progress**: Update your watch status.\n*   **Get Recommendations**: Ask for similar shows.\n*   **Discover Seasonal Anime**: Find out what's airing now.\n*   **Smart Collections**: Organize your list into themes!"
+    },
+    "settings": {
+        "title": "Settings",
+        "subtitle": "Manage your application data and preferences",
+        "deleteAll": "Delete All Animes",
+        "confirmDelete": "Are you sure you want to delete all animes? This cannot be undone.",
+        "exportData": "Export Data",
+        "exportDescription": "Download your saved anime list as a CSV file for backup or transfer.",
+        "downloadCSV": "Download CSV",
+        "importData": "Import Data",
+        "importDescription": "Restore your anime list from a CSV file. Existing entries will be updated.",
+        "uploadCSV": "Upload CSV",
+        "importing": "Importing...",
+        "generate": "Generate New Collections",
+        "generating": "Generating...",
+        "noCollections": "No collections yet",
+        "clickToGenerate": "Click generate to let AI organize your anime list!",
+        "generateNow": "Generate Now",
+        "noAnimesFound": "No animes found for this collection (synced data might be missing).",
+        "errorGenerating": "Failed to generate collections",
+        "importSuccess": "Import successful! Added {{imported}} new and updated {{updated}} anime.",
+        "importError": "Failed to import CSV file."
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "navbar": {
+        "myList": "Meine Liste",
+        "stats": "Statistiken",
+        "assistant": "Assistent",
+        "collections": "Sammlungen",
+        "searchPlaceholder": "Anime suchen..."
+    },
+    "status": {
+        "planToWatch": "Geplant",
+        "watching": "Anschauen",
+        "completed": "Abgeschlossen",
+        "dropped": "Abgebrochen"
+    },
+    "stats": {
+        "analytics": "Analytik",
+        "totalSaved": "Gesamt Gespeichert",
+        "ratingDistribution": "Bewertungsverteilung",
+        "topGenres": "Top Genres",
+        "completionRate": "Abschlussquote",
+        "vsStarted": "vs Gestartet",
+        "noGenres": "Noch keine Genredaten."
+    },
+    "chat": {
+        "placeholder": "Nachricht eingeben...",
+        "thinking": "Nachdenken...",
+        "deleteAll": "Alle Animes löschen",
+        "confirmDelete": "Sind Sie sicher, dass Sie alle Animes löschen möchten? Dies kann nicht rückgängig gemacht werden.",
+        "title": "Anime Assistent",
+        "error": "Entschuldigung, ein Fehler ist aufgetreten.",
+        "welcomeMessage": "👋 Hallo! Ich bin dein Anime-Agent. Das kann ich tun:\n\n*   **Suchen & Speichern**: Animes finden und speichern.\n*   **Verfolgen**: Status aktualisieren.\n*   **Empfehlungen**: Ähnliche Serien finden.\n*   **Saisonale Animes**: Aktuelle Sendungen entdecken.\n*   **Sammlungen**: Liste nach Themen organisieren!"
+    },
+    "collections": {
+        "title": "Intelligente Sammlungen",
+        "subtitle": "KI-organisierte Themen basierend auf Ihrer Liste",
+        "generate": "Neue Sammlungen generieren",
+        "generating": "Generieren...",
+        "noCollections": "Noch keine Sammlungen",
+        "clickToGenerate": "Klicken Sie zum Generieren, damit die KI Ihre Liste organisiert!",
+        "generateNow": "Jetzt Generieren",
+        "noAnimesFound": "Keine Animes für diese Sammlung gefunden.",
+        "errorGenerating": "Sammlungen konnten nicht generiert werden"
+    },
+    "settings": {
+        "title": "Einstellungen",
+        "subtitle": "Verwalten Sie Ihre Anwendungsdaten und Einstellungen",
+        "exportData": "Daten Exportieren",
+        "exportDescription": "Laden Sie Ihre gespeicherte Anime-Liste als CSV-Datei herunter.",
+        "downloadCSV": "CSV Herunterladen",
+        "importData": "Daten Importieren",
+        "importDescription": "Stellen Sie Ihre Liste aus einer CSV-Datei wieder her.",
+        "uploadCSV": "CSV Hochladen",
+        "importing": "Importieren...",
+        "importSuccess": "Import erfolgreich! {{imported}} hinzugefügt und {{updated}} aktualisiert.",
+        "importError": "Fehler beim Importieren der CSV-Datei."
+    }
+}

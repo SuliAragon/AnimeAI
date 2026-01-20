@@ -1,0 +1,57 @@
+{
+    "navbar": {
+        "myList": "Ma Liste",
+        "stats": "Statistiques",
+        "assistant": "Assistant",
+        "collections": "Collections",
+        "searchPlaceholder": "Rechercher un anime..."
+    },
+    "status": {
+        "planToWatch": "À Voir",
+        "watching": "En Cours",
+        "completed": "Terminé",
+        "dropped": "Abandonné"
+    },
+    "stats": {
+        "analytics": "Analytique",
+        "totalSaved": "Total Enregistré",
+        "ratingDistribution": "Distribution des Notes",
+        "topGenres": "Meilleurs Genres",
+        "completionRate": "Taux d'Achèvement",
+        "vsStarted": "vs Commencé",
+        "noGenres": "Pas encore de données."
+    },
+    "chat": {
+        "placeholder": "Écrivez un message...",
+        "thinking": "Réfléchit...",
+        "title": "Assistant Anime",
+        "error": "Désolé, une erreur s'est produite.",
+        "welcomeMessage": "👋 Salut! Je suis votre Agent Anime. Voici ce que je peux faire :\n\n*   **Chercher & Sauvegarder**: Trouvez et ajoutez des animes.\n*   **Suivi**: Mettez à jour votre statut.\n*   **Recommandations**: Obtenez des suggestions.\n*   **Anime de Saison**: Découvrez ce qui est diffusé.\n*   **Collections**: Organisez votre liste par thèmes !"
+    },
+    "settings": {
+        "title": "Paramètres",
+        "subtitle": "Gérer les données et les préférences de l'application",
+        "exportData": "Exporter les Données",
+        "exportDescription": "Téléchargez votre liste d'anime sous forme de fichier CSV.",
+        "downloadCSV": "Télécharger CSV",
+        "deleteAll": "Supprimer tous les animes",
+        "confirmDelete": "Êtes-vous sûr de vouloir supprimer tous les animes ? Cette action est irréversible.",
+        "importData": "Importer les Données",
+        "importDescription": "Restaurez votre liste à partir d'un fichier CSV.",
+        "uploadCSV": "Téléverser CSV",
+        "importing": "Importation...",
+        "importSuccess": "Importation réussie! {{imported}} ajoutés et {{updated}} mis à jour.",
+        "importError": "Échec de l'importation du fichier CSV."
+    },
+    "collections": {
+        "title": "Collections Intelligentes",
+        "subtitle": "Thèmes organisés par l'IA basés sur votre liste",
+        "generate": "Générer de nouvelles collections",
+        "generating": "Génération...",
+        "noCollections": "Pas encore de collections",
+        "clickToGenerate": "Cliquez pour laisser l'IA organiser votre liste !",
+        "generateNow": "Générer Maintenant",
+        "noAnimesFound": "Aucun anime trouvé pour cette collection.",
+        "errorGenerating": "Échec de la génération des collections"
+    }
+}

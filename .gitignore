@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.key
+secrets.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Frontend Build
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# MCP Server Build
+mcp-server/build/
+mcp-server/node_modules/
+
+# Logs
+logs/
+*.log
+
+# API Keys and Secrets
+groq_api_key.txt
+openai_api_key.txt
+anthropic_api_key.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Electron
+frontend/out/
+
+# Executables (additional security)
+*.exe
+*.bin
+*.app
+*.out
+
+# PyInstaller
+backend/build/
+backend/dist/
+*.spec.bak
+
+# Electron Builder
+frontend/release/
+frontend/out/
+frontend/.webpack/
